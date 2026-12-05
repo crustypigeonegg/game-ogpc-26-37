@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://ibv4mmajl4p3"]
+
+[ext_resource type="Texture2D" uid="uid://jc3vp2i2eov" path="res://assets/graphics/New Piskel.png" id="1_lwhkg"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n2rm1"]
+texture = ExtResource("1_lwhkg")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.647709, -16.547003, 16.007427, -16.007427, 16.367146, 16.367144, -15.827568, 16.187284)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.647709, -16.547003, 16.007427, -16.007427, 16.367146, 16.367144, -15.827568, 16.187284)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.647709, -16.547003, 16.007427, -16.007427, 16.367146, 16.367144, -15.827568, 16.187284)
+
+[sub_resource type="TileSet" id="TileSet_cfjc7"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_n2rm1")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4j5ol"]
+size = Vector2(32, 20)
+
+[node name="Room1" type="Node2D" unique_id=947288270]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=542101128]
+tile_set = SubResource("TileSet_cfjc7")
+format = 2
+layer_0/tile_data = PackedInt32Array(1, 0, 0, 3, 0, 0, 5, 0, 0, 7, 0, 0, 9, 0, 0, 11, 0, 0, 13, 0, 0, 15, 0, 0, -131057, 0, 0, -131055, 0, 0, -262127, 0, 0)
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=57583041]
+position = Vector2(19, -32)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=326749631]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1708898603]
+position = Vector2(280, -83)
+shape = SubResource("RectangleShape2D_4j5ol")

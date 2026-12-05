@@ -5,19 +5,20 @@
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_62num"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cfjc7"]
-radius = 64.0
-height = 274.0
+radius = 13.0
+height = 64.0
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_62num"]
-radius = 69.0
-height = 282.0
+radius = 16.0
+height = 74.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=305577178]
 collision_layer = 3
 script = ExtResource("1_snucy")
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=369946060]
-scale = Vector2(139.50002, 139.50002)
+position = Vector2(-1.1920929e-07, 0)
+scale = Vector2(33, 37.500004)
 mesh = SubResource("CapsuleMesh_62num")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=146778428]

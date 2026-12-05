@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cprw8sxreq2q3"]
+
+[ext_resource type="Script" uid="uid://2jir1rcsfyhq" path="res://rooms/stuff/right_area.gd" id="1_xb65w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62num"]
+
+[node name="RightArea" type="Node2D" unique_id=1055966104]
+script = ExtResource("1_xb65w")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1147662049]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1501600502]
+shape = SubResource("RectangleShape2D_62num")
