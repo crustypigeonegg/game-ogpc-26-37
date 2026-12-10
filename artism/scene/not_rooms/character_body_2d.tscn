@@ -14,6 +14,7 @@ radius = 16.0
 height = 74.0
 
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=305577178]
+scale = Vector2(0.60000014, 0.55999976)
 collision_layer = 3
 script = ExtResource("1_snucy")
 
