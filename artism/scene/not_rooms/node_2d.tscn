@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ckumw1vdqgb5v"]
+
+[ext_resource type="Script" uid="uid://cx18duwcsbg1a" path="res://script/main.gd" id="1_h0hhf"]
+[ext_resource type="PackedScene" uid="uid://c7nbh8skon110" path="res://scene/not_rooms/character_body_2d.tscn" id="2_dj8if"]
+[ext_resource type="Script" uid="uid://bcggf8jy3ksmv" path="res://script/room_loader.gd" id="3_6js6c"]
+[ext_resource type="PackedScene" uid="uid://cdmm1lpsgnyti" path="res://scene/not_rooms/UI.tscn" id="4_dd353"]
+
+[node name="main" type="Node" unique_id=536937132]
+script = ExtResource("1_h0hhf")
+
+[node name="world" type="Node2D" parent="." unique_id=1541896219]
+
+[node name="CharacterBody2D" parent="world" unique_id=305577178 instance=ExtResource("2_dj8if")]
+position = Vector2(530, 121)
+
+[node name="room_loader" type="Node" parent="world" unique_id=383645513]
+script = ExtResource("3_6js6c")
+
+[node name="CanvasLayer" parent="." unique_id=238996040 instance=ExtResource("4_dd353")]

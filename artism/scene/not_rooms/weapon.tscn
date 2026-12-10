@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cdtxm6vurr62o"]
+
+<<<<<<< HEAD:artism/scene/not_rooms/weapon.tscn
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsnw4"]
+size = Vector2(51, 20)
+=======
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pm77o"]
+size = Vector2(52, 20)
+>>>>>>> 4b38788d94f10daec2f95be76cbbf9bb9ed4a952:artism/scene/weapon.tscn
+
+[sub_resource type="BoxMesh" id="BoxMesh_62num"]
+
+[node name="weapon" type="Node2D" unique_id=827732773]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=814901231]
+disable_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2027428831]
+<<<<<<< HEAD:artism/scene/not_rooms/weapon.tscn
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_tsnw4")
+disabled = true
+=======
+position = Vector2(2, 0)
+shape = SubResource("RectangleShape2D_pm77o")
+>>>>>>> 4b38788d94f10daec2f95be76cbbf9bb9ed4a952:artism/scene/weapon.tscn
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=872545341]
+scale = Vector2(58.52, 17.6)
+mesh = SubResource("BoxMesh_62num")
