@@ -1,5 +1,6 @@
 extends Node
-@onready var UI: CanvasLayer = $CanvasLayer
+
+@onready var UI: CanvasLayer = $UI
 
 
 func change_paint(change: int):

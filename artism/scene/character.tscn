@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c7nbh8skon110"]
 
-[ext_resource type="Script" uid="uid://c61t6m3co42yt" path="res://script/character_body_2d.gd" id="1_snucy"]
-[ext_resource type="PackedScene" uid="uid://cdtxm6vurr62o" path="res://scene/not_rooms/weapon.tscn" id="2_qug0s"]
+[ext_resource type="Script" uid="uid://c61t6m3co42yt" path="res://script/character_body_2d.gd" id="1_3sh82"]
+[ext_resource type="PackedScene" uid="uid://cdtxm6vurr62o" path="res://scene/weapon.tscn" id="2_8fkne"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_62num"]
 
@@ -13,10 +13,10 @@ height = 64.0
 radius = 16.0
 height = 74.0
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=305577178]
+[node name="character" type="CharacterBody2D" unique_id=1719855732]
 scale = Vector2(0.60000014, 0.55999976)
 collision_layer = 3
-script = ExtResource("1_snucy")
+script = ExtResource("1_3sh82")
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=369946060]
 position = Vector2(-1.1920929e-07, 0)
@@ -34,5 +34,5 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hit_box" unique_id=348783903]
 shape = SubResource("CapsuleShape2D_62num")
 
-[node name="weapon" parent="." unique_id=827732773 instance=ExtResource("2_qug0s")]
-position = Vector2(102, -27)
+[node name="weapon" parent="." unique_id=827732773 instance=ExtResource("2_8fkne")]
+position = Vector2(56.666653, 1.7857151)

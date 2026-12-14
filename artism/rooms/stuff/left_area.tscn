@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://updwmtwwmtks"]
+
+[ext_resource type="Script" uid="uid://cggvkllw6ajgs" path="res://rooms/stuff/left_area.gd" id="1_267qb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62num"]
+size = Vector2(16, 64)
+
+[node name="left_area" type="Area2D" unique_id=885356099]
+position = Vector2(-5, 0)
+script = ExtResource("1_267qb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1535996208]
+position = Vector2(-8, 0)
+shape = SubResource("RectangleShape2D_62num")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

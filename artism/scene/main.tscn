@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://bkxql83dd0icu"]
 
-[ext_resource type="PackedScene" uid="uid://c7nbh8skon110" path="res://scene/character_body_2d.tscn" id="1_itxqv"]
 [ext_resource type="Script" uid="uid://cx18duwcsbg1a" path="res://script/main.gd" id="1_wp4xf"]
-[ext_resource type="Script" uid="uid://dk0e0qax1xku2" path="res://script/room_spawner.gd" id="3_0ha60"]
-[ext_resource type="PackedScene" uid="uid://cdmm1lpsgnyti" path="res://scene/UI.tscn" id="3_brvut"]
+[ext_resource type="Script" uid="uid://bcggf8jy3ksmv" path="res://script/room_loader.gd" id="2_brvut"]
+[ext_resource type="PackedScene" uid="uid://c7nbh8skon110" path="res://scene/character.tscn" id="3_0ha60"]
+[ext_resource type="PackedScene" uid="uid://cdmm1lpsgnyti" path="res://scene/UI.tscn" id="4_4j5ol"]
 
 [node name="main" type="Node" unique_id=536937132]
 script = ExtResource("1_wp4xf")
 
 [node name="world" type="Node2D" parent="." unique_id=1541896219]
 
-[node name="CharacterBody2D" parent="world" unique_id=305577178 instance=ExtResource("1_itxqv")]
-position = Vector2(71, -535)
+[node name="room_loader" type="Node" parent="world" unique_id=383645513]
+script = ExtResource("2_brvut")
 
-[node name="room_spawner" type="Node" parent="world" unique_id=391372343]
-script = ExtResource("3_0ha60")
+[node name="character" parent="world" unique_id=1719855732 instance=ExtResource("3_0ha60")]
+position = Vector2(177, -216)
 
-[node name="CanvasLayer" parent="." unique_id=238996040 instance=ExtResource("3_brvut")]
+[node name="UI" parent="." unique_id=238996040 instance=ExtResource("4_4j5ol")]
