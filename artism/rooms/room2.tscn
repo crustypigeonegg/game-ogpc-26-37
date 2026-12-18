@@ -8,8 +8,11 @@
 texture = ExtResource("1_illd5")
 texture_region_size = Vector2i(32, 32)
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.367144, -16.007427, 15.827568, -15.827568, 15.827568, 15.647711, -16.367144, 15.82757)
 1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.367144, -16.007427, 15.827568, -15.827568, 15.827568, 15.647711, -16.367144, 15.82757)
 2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.367144, -16.007427, 15.827568, -15.827568, 15.827568, 15.647711, -16.367144, 15.82757)
 
 [sub_resource type="TileSet" id="TileSet_62num"]
 physics_layer_0/collision_layer = 1
@@ -20,10 +23,10 @@ sources/0 = SubResource("TileSetAtlasSource_qapjt")
 [node name="TileMap" type="TileMap" parent="." unique_id=211952116]
 tile_set = SubResource("TileSet_62num")
 format = 2
-layer_0/tile_data = PackedInt32Array(1, 0, 0, 3, 0, 0, 5, 65536, 0, 7, 65536, 0, 9, 65536, 0, 11, 65536, 0, 13, 65536, 0, 15, 65536, 0, 17, 65536, 0, 19, 65536, 0, -131053, 65536, 0, -131051, 65536, 0, -262123, 65536, 0)
-
-[node name="right_area" parent="." unique_id=885356099 instance=ExtResource("2_8btvk")]
-position = Vector2(342, -105)
+layer_0/tile_data = PackedInt32Array(1, 0, 0, 3, 0, 0, 5, 65536, 0, 7, 65536, 0, 9, 65536, 0, 11, 65536, 0, 13, 65536, 0, 15, 65536, 0, 17, 65536, 0, 19, 65536, 0, -131053, 65536, 0, -131051, 65536, 0, -262123, 65536, 0, 10, 65536, 0, 12, 65536, 0)
 
 [node name="left_area" parent="." unique_id=1403732919 instance=ExtResource("3_s0xni")]
-position = Vector2(27, -42)
+position = Vector2(43, -41)
+
+[node name="right_area" parent="." unique_id=885356099 instance=ExtResource("2_8btvk")]
+position = Vector2(315, -104)

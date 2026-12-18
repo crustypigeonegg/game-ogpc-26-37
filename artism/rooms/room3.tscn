@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://beo5lrmuduk42"]
+
+[ext_resource type="Texture2D" uid="uid://jc3vp2i2eov" path="res://assets/graphics/New Piskel.png" id="1_2gnyu"]
+[ext_resource type="PackedScene" uid="uid://updwmtwwmtks" path="res://rooms/stuff/left_area.tscn" id="2_wne52"]
+[ext_resource type="PackedScene" uid="uid://cprw8sxreq2q3" path="res://rooms/stuff/right_area.tscn" id="3_ktb77"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qapjt"]
+texture = ExtResource("1_2gnyu")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.367144, -16.007427, 15.827568, -15.827568, 15.827568, 15.647711, -16.367144, 15.82757)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.367144, -16.007427, 15.827568, -15.827568, 15.827568, 15.647711, -16.367144, 15.82757)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16.367144, -16.007427, 15.827568, -15.827568, 15.827568, 15.647711, -16.367144, 15.82757)
+
+[sub_resource type="TileSet" id="TileSet_62num"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_qapjt")
+
+[node name="Room2" type="Node2D" unique_id=575428295]
+
+[node name="TileMap" type="TileMap" parent="." unique_id=211952116]
+tile_set = SubResource("TileSet_62num")
+format = 2
+layer_0/tile_data = PackedInt32Array(1, 65536, 0, 3, 65536, 0, 5, 65536, 0, 131079, 65536, 0, 131077, 0, 0, 131081, 65536, 0, 131073, 0, 0, 131075, 0, 0, 131083, 65536, 0, 131085, 65536, 0, 131087, 0, 0, 131089, 0, 0, 15, 65536, 0, -131055, 65536, 0, -131053, 65536, 0, 17, 0, 0, 19, 0, 0)
+
+[node name="left_area" parent="." unique_id=1403732919 instance=ExtResource("2_wne52")]
+position = Vector2(43, -41)
+
+[node name="right_area" parent="." unique_id=885356099 instance=ExtResource("3_ktb77")]
+position = Vector2(283, -72)
