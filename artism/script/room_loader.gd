@@ -19,24 +19,10 @@ func _ready() -> void:
 
 
 
-func _process(_delta: float) -> void:
+#func _process(_delta: float) -> void:
 
-		
-	if Global.right_area:
-		Global.right_area = false
-		room_instance.queue_free()
-		
-		room_num +=1
-		current_room = "res://rooms/room" + str(room_num) + ".tscn"
-		current_scene = load(current_room)
-		room_instance = current_scene.instantiate()
-		add_child(room_instance)
-		
-		Larea = room_instance.get_node("left_area") as Node2D
-		character.global_position = Larea.global_position
-		
-		print(room_num)
-	elif Global.left_area:
+	if Global.left_area:
+
 		Global.left_area = false
 		room_instance.queue_free()
 		
@@ -45,10 +31,33 @@ func _process(_delta: float) -> void:
 		current_scene = load(current_room)
 		room_instance = current_scene.instantiate()
 		add_child(room_instance)
-		
 		Rarea = room_instance.get_node("right_area") as Node2D
 		character.global_position = Rarea.global_position
-
 		print(room_num)
+	elif Global.right_area:
+
+		Global.right_area = false
 		
+func left():
+	#Global.left_area = false
+	room_instance.queue_free()
 		
+	room_num -=1
+	current_room = "res://rooms/room" + str(room_num) + ".tscn"
+	current_scene = load(current_room)
+	room_instance = current_scene.instantiate()
+	add_child(room_instance)
+	Rarea = room_instance.get_node("right_area") as Node2D
+	character.global_position = Rarea.global_position
+	print(room_num)
+func right():
+	room_instance.queue_free()
+
+	room_num +=1
+	current_room = "res://rooms/room" + str(room_num) + ".tscn"
+	current_scene = load(current_room)
+	room_instance = current_scene.instantiate()
+	add_child(room_instance)
+	Larea = room_instance.get_node("left_area") as Node2D
+	character.global_position = Larea.global_position
+	print(room_num)

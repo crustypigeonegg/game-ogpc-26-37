@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cl667nsibfsq3"]
 
 [ext_resource type="Texture2D" uid="uid://jc3vp2i2eov" path="res://assets/graphics/New Piskel.png" id="1_illd5"]
+[ext_resource type="PackedScene" uid="uid://c7jy5rodlim0y" path="res://rooms/stuff/gate.tscn" id="1_s0xni"]
 [ext_resource type="PackedScene" uid="uid://cprw8sxreq2q3" path="res://rooms/stuff/right_area.tscn" id="2_8btvk"]
 [ext_resource type="PackedScene" uid="uid://updwmtwwmtks" path="res://rooms/stuff/left_area.tscn" id="3_s0xni"]
 
@@ -20,13 +21,17 @@ sources/0 = SubResource("TileSetAtlasSource_qapjt")
 
 [node name="Room2" type="Node2D" unique_id=575428295]
 
+[node name="gate" parent="." unique_id=1677375169 instance=ExtResource("1_s0xni")]
+position = Vector2(-66, -39)
+
 [node name="TileMap" type="TileMap" parent="." unique_id=211952116]
+position = Vector2(-179, 11)
 tile_set = SubResource("TileSet_62num")
 format = 2
 layer_0/tile_data = PackedInt32Array(1, 0, 0, 3, 0, 0, 5, 65536, 0, 7, 65536, 0, 9, 65536, 0, 11, 65536, 0, 13, 65536, 0, 15, 65536, 0, 17, 65536, 0, 19, 65536, 0, -131053, 65536, 0, -131051, 65536, 0, -262123, 65536, 0, 10, 65536, 0, 12, 65536, 0)
 
 [node name="left_area" parent="." unique_id=1403732919 instance=ExtResource("3_s0xni")]
-position = Vector2(43, -41)
+position = Vector2(-108, -29)
 
 [node name="right_area" parent="." unique_id=885356099 instance=ExtResource("2_8btvk")]
-position = Vector2(315, -104)
+position = Vector2(113, -94)

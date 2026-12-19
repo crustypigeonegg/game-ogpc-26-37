@@ -18,6 +18,7 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_n2rm1")
 
 [node name="Room1" type="Node2D" unique_id=947288270]
+position = Vector2(-148, -9)
 
 [node name="TileMap" type="TileMap" parent="." unique_id=542101128]
 tile_set = SubResource("TileSet_cfjc7")
